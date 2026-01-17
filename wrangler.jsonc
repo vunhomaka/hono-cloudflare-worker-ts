@@ -1,0 +1,13 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "hono-backend",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-01-17",
+	"d1_databases": [
+		{
+			"binding": "hono_app_db",
+			"database_name": "hono-app-db",
+			"database_id": "29164a8c-4dbe-49ca-85eb-6d5560ec8a77"
+		}
+	],
+}
